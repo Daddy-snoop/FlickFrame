@@ -1,0 +1,243 @@
+[
+  {
+    "id": "m1",
+    "title": "The Last Horizon",
+    "year": 2025,
+    "genres": [
+      "Adventure",
+      "Sci-fi"
+    ],
+    "rating": 4.6,
+    "votes": 24,
+    "runtime": 118,
+    "releaseDate": "2025-04-18",
+    "director": "Maya Sen",
+    "cast": [
+      "Ishaan Rao",
+      "Leela Varma",
+      "Daniel Voss"
+    ],
+    "description": "When a signal arrives from a forgotten observatory, a young cartographer and her estranged brother venture beyond the mapped edge of their world. Their journey becomes a search for the place they once called home.",
+    "poster": "/posters/horizon.svg"
+  },
+  {
+    "id": "m2",
+    "title": "Midnight Signal",
+    "year": 2024,
+    "genres": [
+      "Thriller",
+      "Mystery"
+    ],
+    "rating": 4.3,
+    "votes": 16,
+    "runtime": 106,
+    "releaseDate": "2024-10-11",
+    "director": "Nolan Ash",
+    "cast": [
+      "Ravi Menon",
+      "Jade Ellis"
+    ],
+    "description": "A late-night radio host receives a transmission predicting an impossible event. As each message becomes more personal, she must decide whether the caller is a witness or a warning.",
+    "poster": "/posters/signal.svg"
+  },
+  {
+    "id": "m3",
+    "title": "Paper Moons",
+    "year": 2023,
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "rating": 4.1,
+    "votes": 19,
+    "runtime": 102,
+    "releaseDate": "2023-02-14",
+    "director": "Anika Das",
+    "cast": [
+      "Noor Shah",
+      "Arun Dev"
+    ],
+    "description": "Two illustrators share a tiny studio above a railway station, leaving notes in unfinished sketches. With a departure deadline approaching, they must decide what their art is trying to say.",
+    "poster": "/posters/moons.svg"
+  },
+  {
+    "id": "m4",
+    "title": "Wild Current",
+    "year": 2025,
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "rating": 4.4,
+    "votes": 17,
+    "runtime": 124,
+    "releaseDate": "2025-07-04",
+    "director": "Kiran Bose",
+    "cast": [
+      "Mila Hart",
+      "Sanjay Iyengar"
+    ],
+    "description": "A stranded river guide races through a canyon to rescue a missing expedition, relying on her instincts as an unexpected storm transforms the landscape.",
+    "poster": "/posters/current.svg"
+  },
+  {
+    "id": "m5",
+    "title": "The Quiet Room",
+    "year": 2022,
+    "genres": [
+      "Horror",
+      "Mystery"
+    ],
+    "rating": 3.8,
+    "votes": 13,
+    "runtime": 95,
+    "releaseDate": "2022-10-28",
+    "director": "Ella Wood",
+    "cast": [
+      "Nithya Raj",
+      "Leo Rivers"
+    ],
+    "description": "An archivist catalogs a collection of silent recordings in a shuttered boarding house, discovering that one empty room refuses to stay empty.",
+    "poster": "/posters/room.svg"
+  },
+  {
+    "id": "m6",
+    "title": "After Rain",
+    "year": 2024,
+    "genres": [
+      "Drama",
+      "Indie"
+    ],
+    "rating": 4.5,
+    "votes": 22,
+    "runtime": 110,
+    "releaseDate": "2024-06-21",
+    "director": "Veena Rao",
+    "cast": [
+      "Asha Malik",
+      "Theo Chen"
+    ],
+    "description": "A small-town photographer returns to repair her family's shop after monsoon season and finds a forgotten set of photographs that changes her understanding of the past.",
+    "poster": "/posters/rain.svg"
+  },
+  {
+    "id": "m7",
+    "title": "A Little Stardust",
+    "year": 2025,
+    "genres": [
+      "Animation",
+      "Family"
+    ],
+    "rating": 4.7,
+    "votes": 26,
+    "runtime": 92,
+    "releaseDate": "2025-12-12",
+    "director": "Mina Park",
+    "cast": [
+      "Kiara Jain",
+      "Finn Lau"
+    ],
+    "description": "A brave little lantern loses its spark and teams up with a wandering comet to bring light back to a sleepy mountain village.",
+    "poster": "/posters/stardust.svg"
+  },
+  {
+    "id": "m8",
+    "title": "City of Echoes",
+    "year": 2022,
+    "genres": [
+      "Crime",
+      "Thriller"
+    ],
+    "rating": 4,
+    "votes": 14,
+    "runtime": 116,
+    "releaseDate": "2022-08-05",
+    "director": "Omar Aziz",
+    "cast": [
+      "Rina Cole",
+      "Adil Khan"
+    ],
+    "description": "A detective follows a trail of old cassette tapes through the fog-shrouded streets of a port city, chasing a case that seems to have happened twice.",
+    "poster": "/posters/city.svg"
+  },
+  {
+    "id": "m9",
+    "title": "Summer on 6th Street",
+    "year": 2023,
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "rating": 3.9,
+    "votes": 12,
+    "runtime": 101,
+    "releaseDate": "2023-05-26",
+    "director": "Priya Roy",
+    "cast": [
+      "Ari Nair",
+      "Cassie Reed"
+    ],
+    "description": "When a building's residents accidentally book the same courtyard for three events, the resulting chaos brings together a chef, a musician and a very stubborn cat.",
+    "poster": "/posters/summer.svg"
+  },
+  {
+    "id": "m10",
+    "title": "Orbit 47",
+    "year": 2021,
+    "genres": [
+      "Sci-fi",
+      "Thriller"
+    ],
+    "rating": 4.2,
+    "votes": 20,
+    "runtime": 112,
+    "releaseDate": "2021-11-19",
+    "director": "Tomas Ito",
+    "cast": [
+      "Evan Grey",
+      "Aditi Rao"
+    ],
+    "description": "The sole engineer of a research station wakes to an unfamiliar orbit. With the station's logs erased, he pieces together the crew's final experiment.",
+    "poster": "/posters/orbit.svg"
+  },
+  {
+    "id": "m11",
+    "title": "The Green Table",
+    "year": 2021,
+    "genres": [
+      "Family",
+      "Drama"
+    ],
+    "rating": 3.7,
+    "votes": 11,
+    "runtime": 98,
+    "releaseDate": "2021-09-17",
+    "director": "Farah Khan",
+    "cast": [
+      "Anil Dev",
+      "Mei Lin"
+    ],
+    "description": "Three generations reunite at a family restaurant to decide its future, rediscovering the recipes and rituals that helped them through difficult times.",
+    "poster": "/posters/table.svg"
+  },
+  {
+    "id": "m12",
+    "title": "A Map of Tomorrow",
+    "year": 2024,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 4.5,
+    "votes": 18,
+    "runtime": 120,
+    "releaseDate": "2024-03-15",
+    "director": "Jonah Price",
+    "cast": [
+      "Amara Wells",
+      "Kavin Seth"
+    ],
+    "description": "A young librarian finds a map whose paths change overnight, leading her into a hidden city where every choice redraws the future.",
+    "poster": "/posters/map.svg"
+  }
+]
